@@ -25,6 +25,21 @@
             </intent-filter>
         </activity>
 
+        <!-- Official WireGuard GoBackend VpnService for real 0.0.0.0/0 encrypted IP masking -->
+        <service
+            android:name="com.wireguard.android.backend.GoBackend$VpnService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse"
+            android:permission="android.permission.BIND_VPN_SERVICE">
+            <intent-filter>
+                <action android:name="android.net.VpnService" />
+            </intent-filter>
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="vpn" />
+        </service>
+
+        <!-- Dark VPN Foreground Notification & Speed Telemetry Service -->
         <service
             android:name=".FreeVpnService"
             android:exported="false"
