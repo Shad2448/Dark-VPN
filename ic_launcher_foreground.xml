@@ -4,13 +4,27 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Outer Neon Magenta Cyber Hexagon Frame -->
     <path
-        android:fillColor="#8B5CF6"
-        android:pathData="M54,20L28,31v21c0,18.5 11.1,35.6 26,42c14.9,-6.4 26,-23.5 26,-42V31L54,20z" />
+        android:fillColor="#D946EF"
+        android:pathData="M54,18 L85,36 L85,72 L54,90 L23,72 L23,36 Z" />
+    <!-- Inner Obsidian Core Hexagon -->
     <path
-        android:fillColor="#090D18"
-        android:pathData="M54,25L32,34.5v17.5c0,15.6 9.4,30.1 22,35.5c12.6,-5.4 22,-19.9 22,-35.5V34.5L54,25z" />
+        android:fillColor="#060914"
+        android:pathData="M54,23 L80,38.5 L80,69.5 L54,85 L28,69.5 L28,38.5 Z" />
+    <!-- Left & Right Cyan Stealth Cyber Wings -->
     <path
         android:fillColor="#00F2FE"
-        android:pathData="M58,33L41,56h11l-4,21l19,-24H56L58,33z" />
+        android:pathData="M34,42 L51,52 L51,60 L34,50 Z" />
+    <path
+        android:fillColor="#00F2FE"
+        android:pathData="M74,42 L57,52 L57,60 L74,50 Z" />
+    <!-- Lower Glowing Magenta V-Chevron -->
+    <path
+        android:fillColor="#D946EF"
+        android:pathData="M37,58 L54,68 L71,58 L71,65 L54,75 L37,65 Z" />
+    <!-- Central Glowing Lock/Diamond Node -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 L61,44 L54,54 L47,44 Z" />
 </vector>
